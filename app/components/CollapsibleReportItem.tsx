@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { ObservationDetail, FormattedReport } from '../types';
+import { FormattedReport } from '../types';
 import ObservationItem from './ObservationItem';
 
 interface CollapsibleReportItemProps {

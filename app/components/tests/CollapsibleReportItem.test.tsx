@@ -1,4 +1,4 @@
-import {render, screen, fireEvent } from '@testing-library/react';
+import { render, screen, fireEvent } from '@testing-library/react';
 import CollapsibleReportItem from '../CollapsibleReportItem';
 import { FormattedReport } from '../../types';
 
