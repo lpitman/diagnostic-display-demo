@@ -7,7 +7,7 @@ export interface ObservationDetail {
   value: string;
   normalRange: string;
   valueQuantity: number | undefined;
-  low: number | 0;
+  low: number;
   high: number | undefined;
 }
 

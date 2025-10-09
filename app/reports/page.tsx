@@ -2,7 +2,7 @@ import { getDiagnosticReport } from "../utils/fetch-report";
 import Link from 'next/link';
 import CollapsibleReportItem from "../components/CollapsibleReportItem";
 
-export default async function Home() {
+export default async function Reports() {
   try {
     const report = await getDiagnosticReport();
 
