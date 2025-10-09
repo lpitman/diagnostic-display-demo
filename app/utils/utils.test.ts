@@ -2,14 +2,6 @@ import { getDiagnosticReport } from "./fetch-report";
 import { emptyFhirBundle, mockFhirBundle } from '../../__mocks__/mockReport';
 import { parseDiagnosticReport } from "./parse-report";
 
-// jest.mock('./parse-report', () => ({
-//     ...jest.requireActual('./parse-report'),
-//     parseDiagnosticReport: jest.fn(() => ({
-//         reportName: 'Parsed Mock Report',
-//         observations: [],   
-//     }))
-// }))
-
 global.fetch = jest.fn();
 
 describe('getDiagnosticReport', () => {
